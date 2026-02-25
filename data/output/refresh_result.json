@@ -1,0 +1,661 @@
+{
+  "generatedAt": "2026-02-25T05:27:30.275Z",
+  "metrics": [
+    {
+      "symbol": "AAPL",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 272.14,
+      "pct1d": 2.24,
+      "pct1w": 3.13,
+      "pct1m": 9.72,
+      "streakUpDays": 3,
+      "streakDownDays": 0,
+      "drawdownFrom30dHigh": -2.15,
+      "trend": "up",
+      "availablePoints": 150,
+      "sma20": 266.77,
+      "sma50": 265.76,
+      "rsi14": 52.23,
+      "macd": 0.7,
+      "macdSignal": 0.6,
+      "macdHistogram": 0.1,
+      "distanceFromSma20Pct": 2.01,
+      "distanceFromSma50Pct": 2.4
+    },
+    {
+      "symbol": "MSFT",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 389,
+      "pct1d": 1.18,
+      "pct1w": -1.98,
+      "pct1m": -16.51,
+      "streakUpDays": 1,
+      "streakDownDays": 0,
+      "drawdownFrom30dHigh": -19.23,
+      "trend": "down",
+      "availablePoints": 150,
+      "sma20": 413.48,
+      "sma50": 450.19,
+      "rsi14": 36.55,
+      "macd": -18.09,
+      "macdSignal": -17.82,
+      "macdHistogram": -0.26,
+      "distanceFromSma20Pct": -5.92,
+      "distanceFromSma50Pct": -13.59
+    },
+    {
+      "symbol": "NVDA",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 192.85,
+      "pct1d": 0.68,
+      "pct1w": 4.26,
+      "pct1m": 2.76,
+      "streakUpDays": 3,
+      "streakDownDays": 0,
+      "drawdownFrom30dHigh": 0,
+      "trend": "up",
+      "availablePoints": 150,
+      "sma20": 186.73,
+      "sma50": 185.11,
+      "rsi14": 63.29,
+      "macd": 1.39,
+      "macdSignal": 0.61,
+      "macdHistogram": 0.78,
+      "distanceFromSma20Pct": 3.28,
+      "distanceFromSma50Pct": 4.18
+    },
+    {
+      "symbol": "AMZN",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 208.56,
+      "pct1d": 1.6,
+      "pct1w": 3.68,
+      "pct1m": -12.79,
+      "streakUpDays": 1,
+      "streakDownDays": 0,
+      "drawdownFrom30dHigh": -15.38,
+      "trend": "mixed",
+      "availablePoints": 150,
+      "sma20": 218.46,
+      "sma50": 227.6,
+      "rsi14": 24.65,
+      "macd": -7.92,
+      "macdSignal": -7.55,
+      "macdHistogram": -0.36,
+      "distanceFromSma20Pct": -4.53,
+      "distanceFromSma50Pct": -8.37
+    },
+    {
+      "symbol": "GOOGL",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 310.9,
+      "pct1d": -0.19,
+      "pct1w": 2.94,
+      "pct1m": -5.19,
+      "streakUpDays": 0,
+      "streakDownDays": 2,
+      "drawdownFrom30dHigh": -9.54,
+      "trend": "mixed",
+      "availablePoints": 150,
+      "sma20": 321.58,
+      "sma50": 319.94,
+      "rsi14": 25.42,
+      "macd": -4.61,
+      "macdSignal": -3.07,
+      "macdHistogram": -1.54,
+      "distanceFromSma20Pct": -3.32,
+      "distanceFromSma50Pct": -2.83
+    },
+    {
+      "symbol": "META",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 639.3,
+      "pct1d": 0.32,
+      "pct1w": 0,
+      "pct1m": -2.95,
+      "streakUpDays": 1,
+      "streakDownDays": 0,
+      "drawdownFrom30dHigh": -13.41,
+      "trend": "down",
+      "availablePoints": 150,
+      "sma20": 668.05,
+      "sma50": 656.41,
+      "rsi14": 28.73,
+      "macd": -4.87,
+      "macdSignal": -0.88,
+      "macdHistogram": -4,
+      "distanceFromSma20Pct": -4.3,
+      "distanceFromSma50Pct": -2.61
+    },
+    {
+      "symbol": "TSLA",
+      "latestDate": "2026-02-24",
+      "nextEarningsDate": null,
+      "nextEarningsSession": null,
+      "earningsVolatility4qPct": null,
+      "earningsVolatilitySampleSize": 0,
+      "earningsDataSource": "none",
+      "latestClose": 409.38,
+      "pct1d": 2.39,
+      "pct1w": -0.3,
+      "pct1m": -8.84,
+      "streakUpDays": 1,
+      "streakDownDays": 0,
+      "drawdownFrom30dHigh": -8.9,
+      "trend": "down",
+      "availablePoints": 150,
+      "sma20": 416.37,
+      "sma50": 439.19,
+      "rsi14": 43.51,
+      "macd": -7.67,
+      "macdSignal": -7.51,
+      "macdHistogram": -0.16,
+      "distanceFromSma20Pct": -1.68,
+      "distanceFromSma50Pct": -6.79
+    }
+  ],
+  "alerts": [
+    {
+      "id": "MSFT-1M-down-critical-16.51",
+      "symbol": "MSFT",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -16.51,
+      "threshold": -12,
+      "message": "MSFT is deeply discounted versus 1M performance."
+    },
+    {
+      "id": "MSFT-1M-down-critical-16.51",
+      "symbol": "MSFT",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -16.51,
+      "threshold": -9,
+      "message": "MSFT has trended down for the month."
+    },
+    {
+      "id": "AMZN-1M-down-critical-12.79",
+      "symbol": "AMZN",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -12.79,
+      "threshold": -12,
+      "message": "AMZN is deeply discounted versus 1M performance."
+    },
+    {
+      "id": "AMZN-1M-down-critical-12.79",
+      "symbol": "AMZN",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -12.79,
+      "threshold": -9,
+      "message": "AMZN has trended down for the month."
+    },
+    {
+      "id": "AAPL-STREAK-up-info-3.00",
+      "symbol": "AAPL",
+      "window": "STREAK",
+      "direction": "up",
+      "severity": "info",
+      "value": 3,
+      "threshold": 3,
+      "message": "AAPL has 3 up days in a row."
+    },
+    {
+      "id": "NVDA-STREAK-up-info-3.00",
+      "symbol": "NVDA",
+      "window": "STREAK",
+      "direction": "up",
+      "severity": "info",
+      "value": 3,
+      "threshold": 3,
+      "message": "NVDA has 3 up days in a row."
+    },
+    {
+      "id": "TSLA-1D-up-info-2.39",
+      "symbol": "TSLA",
+      "window": "1D",
+      "direction": "up",
+      "severity": "info",
+      "value": 2.39,
+      "threshold": 2,
+      "message": "TSLA is extending a short-term rise."
+    },
+    {
+      "id": "AAPL-1D-up-info-2.24",
+      "symbol": "AAPL",
+      "window": "1D",
+      "direction": "up",
+      "severity": "info",
+      "value": 2.24,
+      "threshold": 2,
+      "message": "AAPL is extending a short-term rise."
+    }
+  ],
+  "news": [
+    {
+      "symbol": "META",
+      "title": "Why Is Meta Platforms Stock Underperforming? - The Motley Fool",
+      "source": "Google News",
+      "publishedAt": "2026-02-25T03:33:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnBDSUdKckRoQy14ZjgzbFFKUE1tUk5tZ0lRTEdxU3Y4VmRhVUJQWGNlWmcxc1h1V18wUHlleGtiYXZ2SF91MDZ1OHExZ0JobXJ1UkhoRDFQZ2NmS3pmMG9EbWRreVJISTRZTzNScFhtNUZPZllGSHE1cnRFaXFxVk42Z2ZwY3dSYy03bVREZw?oc=5"
+    },
+    {
+      "symbol": "NVDA",
+      "title": "Why Are Stock Market Futures Ticking Up Today, 2/25/26? - TipRanks",
+      "source": "Google News",
+      "publishedAt": "2026-02-25T01:22:21.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3I1MkF1QU10SmdkXzJzelBBdFBFcHFzU0l3UVNJQkJUN2Nwem1kYmVOTENSa0NSakF3N3VqYU5pMFNXYnhRRFlIX3pqMjlZY3JDWGxXZXg4VFZiUmI5ZlVQTkd5RUxxTmh0Q3hSVFVMeUVpYzNFSUVIQ2oxQTV3QTZuVnpaeXlEWmVXSjliTk5Ob1JBY01KS3B2Ry1WdW5ZaEVwZ19sX2ctcm9uLWFIV2dhczM0X0Et?oc=5"
+    },
+    {
+      "symbol": "MSFT",
+      "title": "Goldman Sachs resets Microsoft stock forecast - thestreet.com",
+      "source": "Google News",
+      "publishedAt": "2026-02-25T01:07:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcERFNmJhejRUcnYwX1A4dktJbkhIVE8wYlpzUFR1Mm5TVTdEcWlKZjkzTUxqdng2MmxmLXlBc0VwTDR3UzRhc1FpRHpZYXhmOWhiVnhPdlFDb3Y5dXJDVy1YUUFNQXFWWnQzdmYxU3llelBaby1rWE1lX01DRzU5SUNYQzBlX2p2VzMyYkdpV1BwZw?oc=5"
+    },
+    {
+      "symbol": "AMZN",
+      "title": "Amazon's Stock Dropped 11% After Its AI Spending Announcement. Here's Why That's a Buying Opportunity in 2026. - The Globe and Mail",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T22:38:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUkc2YVU2cTVucm5mX2U0MnBacEhhVE9QWkpnVm9lbHNDczVJb3RWYkRwTFNCNlV4UkN3am1wVWU0RjU0OTUwYVJPS3pzWDExNFFpS0NiY1hDU21iUEk4TU8xX3FJVEk5M0FCQ3BIZG44dFlKVUlrSC1FcGJRWmRTdGd1czB5cUVSY3BrRVhpdDV4T3BLNC16RjM0QnU0ZUZBUmhwLWFhcmZhbkdSeDdJV2RtUjBMODBpZExDOHVwaklKRlh3cV8xZ3U0ZnI3TzljUDVRTzQtZmprZWtPUUxkMEtkbGszN0l2YWJ6VFpiVENWeGdVYktUakczXzV6Y3pBbWtkNVlhcjlULVN3MnZncE5MZUQ1Nm8?oc=5"
+    },
+    {
+      "symbol": "META",
+      "title": "Racing to Catch Up With Nvidia, AMD Signs Chips-for-Stock Deal With Meta - The New York Times",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T19:13:30.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jMnRwUTk4amRwMmhfVVNfdDdBR0xJRF9QN3o1SzJaTHYwa3ZBNXBGMmpwSzZCMFFFNF9qVmZGU0VxUElDVTJRVXF5dzlZbEpMLW5EU1ZGVmt3VmxDUE1Od3JBZU1NUl9FZHlqUi1fTzRleVR0?oc=5"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "“Wrongfully and Baselessly”: Tesla Stock (NASDAQ:TSLA) Gains as Firm Pursues California - TipRanks",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T18:37:30.000Z",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODBCdEU5cWxnbUtnN2xlNDF1MEZPaDlfdGxabnNoZ3p2SVR4cXBmX1NXSkItNjUteXlrLUpER1hxcFp1Z1JhSGtQb1FFcE14Uk4yNGhiYlR0Tk54RFZFUDh2a2FyVUMyZkJoTUxKUFJlYnlERVpoTGRDTDNjTnV3S0h6Y3dWdEIyZDBFMjFWZlh2Y3Y5WG5wcVA4X0ZYT0VXTWpHcm1pRTBBQVVpUFo1bVFn?oc=5"
+    },
+    {
+      "symbol": "MSFT",
+      "title": "Microsoft Is Sliding—An Insider Buy and Oversold Signals Are Changing the Setup - MarketBeat",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T17:24:44.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQThkRUw5LVk5dGViUzlnWG4xUFNIeXEwWkJJeDhJVXphOV9kSklpb01UNWdHSm9uaG5aN2lTazdURFJCTndoQnMwOVhxNWY0bEhnTjNjUWlMd1UwT1ROVVdHM3ZXQ1h2OHp5cFkxSmZiajg5c1BZSUZfcTJOZ2F1RVp5UjZTdFNRVFFLYldJZWJFS1BVSTBLd2NlOG4weE1LUUVsX3lQTW9Ra1NkbnM5RzJKTkdfS0k?oc=5"
+    },
+    {
+      "symbol": "AAPL",
+      "title": "Apple shareholders greenlight executive pay, reject China proposal: report - Seeking Alpha",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T17:04:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzNNTTNKZlQzQ0tuR2VwNTFhRm4yeFoyWTdEVDdra2ZxM0hvWEZUVE0tVGhZNThvNkhqNkZ3X2Z0bnhIazlqa2d4a29UU2JQcm4xWnN1UlBHSWhSdVNUOGVtVFJDano2VXVpU1pwYkxud1FtdTEwZmtNMUV5cjR6UE1RM0s5NHBqYi1oZWh4WC1yMWFGekE0dWlkOG1HeHJ3djZFZC1B?oc=5"
+    },
+    {
+      "symbol": "NVDA",
+      "title": "Nvidia's Earnings Are Almost Here. Here's the State of the Magnificent 7 Stocks. - Investopedia",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T16:50:17.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDZmNTZwaFlTalBHWkZPeXZ6dDljUWNxdmpVY0UxZ0hRbDVFbDZudE44NC1EVXVEOUdvM3ZxSk0yQTJNamNjWmYtOVRzeUJfLU1yMHl3ek9QWk5vd1BpR0RyeWh4cUlTT21aU2VuY1RDSW5GbkRPZVYxM1BFaDZTOHNabEc3M3l6alFMTzNlVjRDd2lpZlBCSVFwUXp3cjlObklDbWw1Z0owQ042UDZpbzVtS25rVzhBbFdza3VR?oc=5"
+    },
+    {
+      "symbol": "MSFT",
+      "title": "Microsoft Stock (MSFT) Up on Reports that Xbox Employees are Pleased with Leadership Changes - TipRanks",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T16:06:49.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczBsVlBhUjdRSlUtdERnRHJjajVlQ3NkX29Pd2VkbkRrdXJyRElqYWIzTEZiSlRJZExmSjZ4MElBQ3NEanpLeFQyWFJXRmNHODE4NHFFYi1TbVI3NTF6OWl1MTZPWjBuSml4YmtsZkZ1M2FMbjVQa05pY25EWDloeS1hREtRSnZpRHpidm50eXlaQ043T1FxVzNJaEpXdlVDZVN4LWZIV202b0R1V1lUbVVlRmZ1anBoQ3lMTg?oc=5"
+    },
+    {
+      "symbol": "MSFT",
+      "title": "Microsoft Is In A Bear Market, Which Is Creating A Major Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T15:32:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGVFRkhoZUhFNFdvSk9uZzZ4M29KVGo2WTdjblRpV2lFbnl1engtMzdackN6YUx3LU92SjcycnpoZHJSdlQyS2JBNHVVSGxHODRyRk1BSmhabmNydHBBU1FXWnF2NDJWUW85MklobXJuT25KTTVjZi1OZ3lTZXJLeWNESGFWU21YRkl3VzNvdXduME5odFpWWU5IVlJBeXN3UW9MLWpVLXZIaEE3?oc=5"
+    },
+    {
+      "symbol": "META",
+      "title": "Meta and AMD announce 6-gigawatt GPU deal as part of AI build-out, AMD stock jumps - Yahoo Finance",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T14:42:36.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObE54ZnR0MEFaMEZIQWhPSVNESGZQQ2NQTDMzZFBVRVJ3bnJPNFpHQXpRTGk4VTJpTFVGanB1SVduUmhjRnNEbmRZWG5hXzlqVUVPR1NLTG5qSEM4MWVuVFdkcHZOem1fVlg4SUx6OHNYVkh4UG01dFBDaU1VS1Vrb0tKRlpDY3c1UzkyRkdqcWZOalF5SE85V2RnMS1obTdKZ3JGYzlNbDh1NV94MmtWT2YtWTg3MVNfei1UVnRmVkVFMzA3N1E?oc=5"
+    },
+    {
+      "symbol": "META",
+      "title": "Meta strikes AI chip deal with AMD days after committing to deploy millions of Nvidia GPUs - CNBC",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T12:00:01.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc2ppUVhkZU03cXN4cUNwS3RXdEJJcmJST1RBUnBIcEhOd1E0VFBNekFoVjRKelJGeWEwckZlLXVJVGY5TEpiT0dELU5aaG0tNktmbzF6bXNXclQ5Q1E4SDdWM2p1UXd6NzJ1dWF5MFhnN1RDNDVpdTFqUmhLaU5ZMEdIQ3Rnbi1lZ0FCNVhET25sblVxSlFZTjU4RzZzLWhDcXFRUFJmWdIBrAFBVV95cUxQbU1GQm44YUdzT19wdVhFS1A4N25LMnp5NmlnMS1vZEZLdktUa2pCNlRkOElYYnNPSGxTcGNKeHA3QktGc0ZNVDYxTlNEZ01GM1phYUMwWEprU2htcjltSEFJa0FLLUkzZUIzN3F6N2NnTDNqSlZBVk9xYXJfM1M5d25TOGJaM0lHcURLZllvUjFUb1M2ZC1rMUFEUjYxcV9rdTdwQWg0cUtUSEpy?oc=5"
+    },
+    {
+      "symbol": "MSFT",
+      "title": "Assessing Microsoft (MSFT) Valuation After Recent Pullback And Fading Share Price Momentum - simplywall.st",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T04:10:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2ZLY3ZxV1lVN0hrNVgzaE4yNWN6bUVTZXFNUUlIQURKc1BpbkgyUGdaSmM1VEJkbzhtTUp5eDMycGpTLTVhU0xBVVpFeFlCcUN1YUZHRmJsN2dQOVYybEVXamlpMWhLRk1CaVB1NWVGM0ItWmQ4dkZGbEJLRXhNcWt2X2hXbTV3cTRZdHFIcTRLbzZaUG9SVS1yY0ZUSF9oZXpFRnExR0VOMDJPUzNVblRud1o0UlQzS3oxSGJhSzRyOF8tQVQ40gHMAUFVX3lxTE5vVTR5bVZ1SFVwZUZBWjhJcjRDOER0Y2x1R3J1VC1Vd3J0ZjE5N090QlAxSEZGSE8xUmNVT3pFbXRqNFpBY0pibHQwLVNMZWZsbE1jY2VDRkxxY0VjdDZfUllCR2FHZHU3VEI4ZUNSajdBMUNYYVN0MFl0X2NuYUY1VzBXel9wUDVuR0xzSVlTNUtSTWtsNGdRS29vTmM4aTFvV2trSW5uMnBiYWVfMHNwYUNhMVV6SjNQU0VjYkdaQXllaW5sSnFiVm9Pag?oc=5"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "Tesla Has a Robotaxi Problem, and That's Bad News for Its Stock - The Motley Fool",
+      "source": "Google News",
+      "publishedAt": "2026-02-24T00:05:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGo0N20xbDN0bmVHaExyWWl2cnhYczdZazF5cnN4WXEyMVFnYVdVSGtkVXoxOVlfcmxpTEdPWFpQNm5XMmcwZ1A1b0ttaElsX0JvWmpFYUREV2V2dzg4MW0wbV93VkR4bjdzaElPNzVNazBoMFJ0akFWQm9fUmZIR1Zza0hBUEVkOTN1b0NucjNwTVdNa0NLRg?oc=5"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "Tesla: The Primary Kinetic Anchor Of The Autonomous World Order (NASDAQ:TSLA) - Seeking Alpha",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T17:57:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSlRJM1dvaWp1QUk5eTNudHQyTjExOExNNGY5ZTRvUVRzaURpQWFPb0oxdFVVUVNzbnB2U083R05FajEzT056SE1neVpaTDRaUnZzYmFBNUxmX3hWQW4zRG1CUE5RblVkX09sT3RudHU0XzlIaGctT2lXeGpNQ01QaGFIRzQwSU5iVjlwb2o0T21yUm85NTgzZUM0UQ?oc=5"
+    },
+    {
+      "symbol": "AAPL",
+      "title": "9 Stocks Charlie Munger's Money Manager Loves - Apple (NASDAQ:AAPL), Bank of America (NYSE:BAC) - Benzinga",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T17:47:13.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFNscEhiQWpyT21zN1JCS1dWOVpaS3lNa2VnU2VSMmZHcm9SRk54ci1QVDRoQVBXcFRNV0hHVjByYzFjMmpVV0k5SzdRbVBkS1pOSlNRVmFScU0tUGRKUEdYWmJ0d0pXa3V5N2REMFNkd2trYXpzenhRTnFZc3VQc3RzbzRoUGtpVnBEQUdqLXk5V2x0MFZZ?oc=5"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "As Tesla Cuts Cybertruck Prices, Should You Buy TSLA Stock? - Barchart.com",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T17:16:09.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlRhTnJPUnl5Y1NncnUwUUItS1FWWDhzUFpRM09ocW1TcFNSb2RSSjVLanloZ19DUmRUMmlyWUxzdHlkLWpPei1CN2V6VXlGQnpvdU04UTVDQUxfUTY4dHRoSEN0UEU2alp5bFlpLTNObXNqTGJUUVd4U1VYOVRVeWVYMG5zV3dZZ2kwLUlfNGVWMVQyd0puSjZtR3lMWHlSVXc?oc=5"
+    },
+    {
+      "symbol": "NVDA",
+      "title": "AMD Vs. NVIDIA: Which AI Stock Is The Better Buy For 2026? - Forbes",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T16:50:49.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMU9iWkEwNXFnbWxoUEpBQ1BHN3h2QUhYLW9ZRzZ0X0JFT2tIaTN2NWlFVjZkdGdtVlFqVzh5ek4yQXlTcWUzampmQmU0b3RXNGxwQWpkUHU3VkdhZkIxd2ZBZ2RWU2g0NGE3MG9kbXFCUGNCQ0FrZXFKUks2dW5QY3I4M0tkOXFMV2lBZEdrYmc0X0UxUnFOS1pubkMyYzFrUHpZWm9DM2xDU09BdkE5WGY4X0E?oc=5"
+    },
+    {
+      "symbol": "GOOGL",
+      "title": "How To Buy Google Stock At A 30% Discount? - Forbes",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T16:39:40.000Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTHZvTndQRHdrY1ZkMnY4U1R0SVBXdTZ6cy05b2djdjRzZ3FFOG1jeHVENzk2Si1sbXk5ZFVkY2pWUktZTlVvTEdaYkJuUzJ0QzZtTlA4R0hXb2pOUXFPTVRoVUNmbWFXWGtqNFhXaXd0a0hxTWsxbDl6YTNvNDU0Y0RfUnUyTVFYMUp3Vjh4aDdTa1ZhLTdOQkU4NjhhSXl4?oc=5"
+    },
+    {
+      "symbol": "AMZN",
+      "title": "Why The Amazon Stock Sell-Off Isn’t Over Yet - Forbes",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T16:19:10.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX01OQmExVVNHUVBpbWZCNXdqUXgtYXpWSk14RVV0M3FFT0RHemE0VmxkUlU3eHA5SEtyT0tOdXBwSHhCZGx4QURmaUhZcUtHOXVOTTNhT3pWX19maDh4dmJHY01nc200NXVWX3VacU11MUMxY2NhblJKY2xKZjU1Y0p6dzBXa3ROdDEycEducnJhc0NkbEh6TFhLODBnaGtqS0ZpMw?oc=5"
+    },
+    {
+      "symbol": "GOOGL",
+      "title": "What’s Really Fueling The Google Stock Rally? - Forbes",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T16:12:22.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWxWd0lUVjBhU195bUF2SDVwLVJ5OFFkbWlxVDJLTDBBWjJ0aGxWdGlIcGdWM3Y5dmpETEk4TFh5QXBDeFZmYV9XaHFUZE5HZHJmUzRDM251YktVVkNNamFHdG0xTGZ2c2hNSjJCeGotbUdvdlkyVmdpVDhmWE8wS2tBUFNwSERpNVJxRTR2anN6RmU3bG4wOGxXQ3hEV3lFcjF0aw?oc=5"
+    },
+    {
+      "symbol": "GOOGL",
+      "title": "Jim Simons’ Renaissance lowers stake by $700M in hot dividend stock - thestreet.com",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T15:07:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaUZTLUNjQ2ttbE5ETG9FMUpsTE1XUGNnN0FsLWNsZXR5RXB5VjNtSFhrRXRwNjRzc2FUSGp5ckI5Y190YXpaeUVKWWJKT1Vuanp1MmZfTXJFdWQtZkk5YzlRdlFmMDRqZEZidXRsUGdsVDBaaFQ3MGpDOFdPbnkxQUF2aFhOMkpwMTFHRzFIc3F2U1hYY21TREhxRVB2UE43dkNQTDJPYmNfbVlaSzNUaUpDRkpFVnBWcWFEUnREeWdGOWg2WnVSWmszXzlxS2c?oc=5"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "Uber Rolls Out New Effort To Attract Robotaxi Partners - Investor's Business Daily",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T15:06:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUUxamNOZDJzZlVMN0lpejZ1VmdrVkZxWHRielMxYnNlV3BzOFdzZ2M2Uk9lZl96Sm9IUk1XS3YyNGJiQVFiLXdFdzV0NmR2M3lTMlF5MXpXblFHY2lydU9NRnZJOC1LOHJzQUVjT1hqUk9qVDQ4eUlOaGNUV180VG1McEEwMXFxaEd1WldEM3I2QjI5UFE?oc=5"
+    },
+    {
+      "symbol": "AAPL",
+      "title": "Apple’s Stock Recovery Is No Recovery At All - Yahoo Finance",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T13:53:11.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak5XaXhPbXJzc0tOQWFwSlJHSzkyaTJkVlBfc3QtdW40UDlpd0EtLUw2bHBEOXg0S1pPdmh6Q1BzNzFscVdINFJlSGpGY3hMQWl3NFQxU0l6enBGbGpvUUM4TXJ1M2FPSWIxdGhsbnBSeWtMa0tiZ2xhTFhMeWRxTnB1dzQ?oc=5"
+    },
+    {
+      "symbol": "AAPL",
+      "title": "Apple: The 2.5 Billion Device Machine - Seeking Alpha",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T13:49:18.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXB0LWxMUlA4MnFkNFlzTXBjRnJNUU9TajNpYlZpWmhtUS1WZVRqN1dwTXVzV2MxUHYzb2dNZmY1YXFWdUxXVEVqVmxjaTdVY1JXN3p0ME1ua2xCVVNkQmhkaFNjM3ZHNHhpZ1g4UFd1OURCdzdSNVI3UUlFcUJXa2V5Zw?oc=5"
+    },
+    {
+      "symbol": "GOOGL",
+      "title": "Google Stock: Wells Fargo Upgrades On Three Traits Of \"AI Winner\" - Investor's Business Daily",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T13:08:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDJ3elNlRUMyVm9tYl9UQjA0VVdOTXhvYzFEZWFINDlpaTRVV3I3N1BieDRtVThTa21nNGZtR2hpb3ZRS2JjdWVoT2JNWWpmT3ltUVlYb0FtYTltMU5FaVRZVjFPQ2xxWFpzUE5YSUZsUVk5N0N3UmFjUTkzcDBvSHVXY0VxQVpJVzlTR1AyTQ?oc=5"
+    },
+    {
+      "symbol": "GOOGL",
+      "title": "‘Time to Get More Constructive,’ Says Wells Fargo on Alphabet Stock (GOOGL) - TipRanks",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T10:03:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUZOYjFQZ2RiTzBzai1Jb1BSNGdUSnBnTXFIV1Z1RjRGVkVpWU9jVkNGSXByQkJDcmhYekVPdzRkaGlHYmJTY3ZNbmppMjFqT2dBWDRqSUw5eWpndFNNWnB4TU9GUUNsQnF5R1hVUENNU1NXRmRFSjJTZDU3MEdCcFJ6MXBuSmQ1MFZKZXUteEFSUExoUEZpQzNJV3NMQ2F4TXc?oc=5"
+    },
+    {
+      "symbol": "AAPL",
+      "title": "You Don't Need to Buy Apple Stock. Here's Why - The Motley Fool",
+      "source": "Google News",
+      "publishedAt": "2026-02-23T09:02:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblY1LXpZZE1kSGI4TzU5U0NGcGM0bEVENWpGTmJEVkdMZE1SOE9iZFVJbHFyZm82aDVXRFllOGl5alg5eFBsaVlyMkRfZDVmOFlxZVNJLUNVN2FWaTR6TmozR2lPZ0hLRFI5QTJ1NkRNMDR6c3lQN01zWkRSZC1vYkFyMHkyV0RPRHFtM1lB?oc=5"
+    },
+    {
+      "symbol": "NVDA",
+      "title": "Nvidia buys $3 billion in under-the-radar tech stocks, exits Arm - thestreet.com",
+      "source": "Google News",
+      "publishedAt": "2026-02-22T23:37:01.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1NGT00wTDlxdXJBNWhxS09kMzdhMjEzaVJQNlg0RHVTM00xTE9QWGkzbW5jYy1MdFNmRzhzcEJIQlNYcElIRlNvU25ENGdORm9GTHNxUGxwc1VIaExNVUNlWlFpa1hHRlFsSWhrVk95Y016YlJ4OTJxZHRtLVJzMHhScXFjT19uWGRObUlmV2g0VUhTTDlfRm5BSkVMZzg?oc=5"
+    },
+    {
+      "symbol": "AMZN",
+      "title": "Amazon (AMZN) Feels Misunderstood, Says Jim Cramer - Yahoo Finance",
+      "source": "Google News",
+      "publishedAt": "2026-02-22T17:05:55.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON295ZXpnOXppbTlZM0J2MF8tdk5fYXJabjh4amdkYnQtQlhuT2kxOUQ4aVViYVNWSU1nSmQxX3JFS0IyeW8zU0J5WFFiRVB1WjdOMC02TEk3M05rZHpPbUJpRUNnWTE1QTZkM2NlMS04Y1QtREhvZUNTZ2kwRmxsaE9hZUkzUEJoMEE?oc=5"
+    },
+    {
+      "symbol": "AMZN",
+      "title": "Could Amazon Stock Gain 79% This Year? 1 Wall Street Analyst Thinks So. - The Motley Fool",
+      "source": "Google News",
+      "publishedAt": "2026-02-22T16:15:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdBMkkyNlpEcWlpaVdXTHRJZ2xsZmY1dU42QUJRWS15WUdCNHpHanFUQUdOeDN1dUQxNEFNTUQtbERjQlVhX3VIbXk5MDA2M2x6VFBnSHFPSmhwcEhlX2REdHJfdjRnQ1VFYXhCeDhxbDVOc1gwVTE1VHZPemxiMVQxNUNKbGlfYjM3LW1obEFPaVlnMjNuVw?oc=5"
+    },
+    {
+      "symbol": "AMZN",
+      "title": "‘That Doesn’t Make Sense,’ Says Top Investor About Amazon Stock - TipRanks",
+      "source": "Google News",
+      "publishedAt": "2026-02-22T15:00:18.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxZYTlqeWZXUG5HXzhkUkhMOTVHa1d5NDR3aXFLNThHU0lLVHRGQzE2XzZseUxCWThMdFhiT3NXTFh1LTdrSUg5cDgzQ1FHd3VWOUFmZWY3QVhvalZ1NVNpcU9nUnkxME51TXFwM0NDUzlQaWVzc2IySDVPT1V1ZzBhNzc1R09Db2JYSWx2RWhuZDg?oc=5"
+    },
+    {
+      "symbol": "NVDA",
+      "title": "1 Stock to Buy, 1 Stock to Sell This Week: Nvidia, Intuit - Investing.com",
+      "source": "Google News",
+      "publishedAt": "2026-02-22T13:37:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbld2Rm1DQmtBdGk4MVJqOUhfZDJYX1U5UDFReVNlTGJwLUpmaEIxUkVFcGVpY2FUM2w4aFZ4YndYaDd3X0pwZU5vNzYtdUxkSjlvVlFjNnliaWV2U3Y4WVpSelhJanZtRlBWVWRZdHh0c3ZKN3hIVzRKbXUtTlN5UzNsYmFpYTBRX0JBdldqM3JDclB2c2lWU1lleTRET2ho?oc=5"
+    },
+    {
+      "symbol": "META",
+      "title": "The Cheapest \"Magnificent Seven\" Stock Is a Screaming Buy Right Now - The Motley Fool",
+      "source": "Google News",
+      "publishedAt": "2026-02-22T04:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVdFUWxnaDN4UFU1cVJqZlhiOV9pU3oySGdQbDd4VUpkdEJZSHJVQUdIa3FzZDlNcVdMWUNsR1lKY2N6ekgyMnBKNnhLNmpSaXdrblBNMnJ0aGJLd3VvTUJadFFnMWlRSVdXWEliR2ZvdEpPdXBGYU5aTU5FeTI4ZDZybzRjY1g2X0RkSnU2aWdRWTlOdGs4Rw?oc=5"
+    }
+  ],
+  "portfolio": {
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "shares": 20,
+        "entryPrice": 178.5,
+        "marketPrice": 272.14,
+        "costBasis": 3570,
+        "marketValue": 5442.8,
+        "unrealizedPnl": 1872.8,
+        "returnPct": 52.46
+      },
+      {
+        "symbol": "MSFT",
+        "shares": 8,
+        "entryPrice": 395,
+        "marketPrice": 389,
+        "costBasis": 3160,
+        "marketValue": 3112,
+        "unrealizedPnl": -48,
+        "returnPct": -1.52
+      },
+      {
+        "symbol": "NVDA",
+        "shares": 15,
+        "entryPrice": 108,
+        "marketPrice": 192.85,
+        "costBasis": 1620,
+        "marketValue": 2892.75,
+        "unrealizedPnl": 1272.75,
+        "returnPct": 78.56
+      },
+      {
+        "symbol": "AMZN",
+        "shares": 10,
+        "entryPrice": 164,
+        "marketPrice": 208.56,
+        "costBasis": 1640,
+        "marketValue": 2085.6,
+        "unrealizedPnl": 445.6,
+        "returnPct": 27.17
+      }
+    ],
+    "summary": {
+      "totalCostBasis": 9990,
+      "totalMarketValue": 13533.15,
+      "totalUnrealizedPnl": 3543.15,
+      "totalReturnPct": 35.47
+    }
+  },
+  "summary": {
+    "generatedAt": "2026-02-25T05:27:30.275Z",
+    "symbolsTracked": 7,
+    "alertsCount": 8,
+    "topAlerts": [
+      {
+        "id": "MSFT-1M-down-critical-16.51",
+        "symbol": "MSFT",
+        "window": "1M",
+        "direction": "down",
+        "severity": "critical",
+        "value": -16.51,
+        "threshold": -12,
+        "message": "MSFT is deeply discounted versus 1M performance."
+      },
+      {
+        "id": "MSFT-1M-down-critical-16.51",
+        "symbol": "MSFT",
+        "window": "1M",
+        "direction": "down",
+        "severity": "critical",
+        "value": -16.51,
+        "threshold": -9,
+        "message": "MSFT has trended down for the month."
+      },
+      {
+        "id": "AMZN-1M-down-critical-12.79",
+        "symbol": "AMZN",
+        "window": "1M",
+        "direction": "down",
+        "severity": "critical",
+        "value": -12.79,
+        "threshold": -12,
+        "message": "AMZN is deeply discounted versus 1M performance."
+      },
+      {
+        "id": "AMZN-1M-down-critical-12.79",
+        "symbol": "AMZN",
+        "window": "1M",
+        "direction": "down",
+        "severity": "critical",
+        "value": -12.79,
+        "threshold": -9,
+        "message": "AMZN has trended down for the month."
+      },
+      {
+        "id": "AAPL-STREAK-up-info-3.00",
+        "symbol": "AAPL",
+        "window": "STREAK",
+        "direction": "up",
+        "severity": "info",
+        "value": 3,
+        "threshold": 3,
+        "message": "AAPL has 3 up days in a row."
+      },
+      {
+        "id": "NVDA-STREAK-up-info-3.00",
+        "symbol": "NVDA",
+        "window": "STREAK",
+        "direction": "up",
+        "severity": "info",
+        "value": 3,
+        "threshold": 3,
+        "message": "NVDA has 3 up days in a row."
+      }
+    ],
+    "topMovers": [
+      {
+        "symbol": "TSLA",
+        "pct1d": 2.39
+      },
+      {
+        "symbol": "AAPL",
+        "pct1d": 2.24
+      },
+      {
+        "symbol": "AMZN",
+        "pct1d": 1.6
+      },
+      {
+        "symbol": "MSFT",
+        "pct1d": 1.18
+      },
+      {
+        "symbol": "NVDA",
+        "pct1d": 0.68
+      }
+    ],
+    "portfolioSummary": {
+      "totalCostBasis": 9990,
+      "totalMarketValue": 13533.15,
+      "totalUnrealizedPnl": 3543.15,
+      "totalReturnPct": 35.47
+    }
+  }
+}

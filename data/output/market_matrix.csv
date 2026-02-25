@@ -1,0 +1,8 @@
+symbol,latest_date,next_earnings_date,next_earnings_session,earnings_volatility_4q_pct,earnings_volatility_sample_size,earnings_data_source,latest_close,pct_1d,pct_1w,pct_1m,streak_up_days,streak_down_days,drawdown_from_30d_high_pct,sma20,sma50,rsi14,macd,macd_signal,macd_histogram,distance_from_sma20_pct,distance_from_sma50_pct,trend,news_count
+AAPL,2026-02-24,,,,0,none,272.14,2.24,3.13,9.72,3,0,-2.15,266.77,265.76,52.23,0.7,0.6,0.1,2.01,2.4,up,5
+MSFT,2026-02-24,,,,0,none,389,1.18,-1.98,-16.51,1,0,-19.23,413.48,450.19,36.55,-18.09,-17.82,-0.26,-5.92,-13.59,down,5
+NVDA,2026-02-24,,,,0,none,192.85,0.68,4.26,2.76,3,0,0,186.73,185.11,63.29,1.39,0.61,0.78,3.28,4.18,up,5
+AMZN,2026-02-24,,,,0,none,208.56,1.6,3.68,-12.79,1,0,-15.38,218.46,227.6,24.65,-7.92,-7.55,-0.36,-4.53,-8.37,mixed,5
+GOOGL,2026-02-24,,,,0,none,310.9,-0.19,2.94,-5.19,0,2,-9.54,321.58,319.94,25.42,-4.61,-3.07,-1.54,-3.32,-2.83,mixed,5
+META,2026-02-24,,,,0,none,639.3,0.32,0,-2.95,1,0,-13.41,668.05,656.41,28.73,-4.87,-0.88,-4,-4.3,-2.61,down,5
+TSLA,2026-02-24,,,,0,none,409.38,2.39,-0.3,-8.84,1,0,-8.9,416.37,439.19,43.51,-7.67,-7.51,-0.16,-1.68,-6.79,down,5

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "generatedAt",
+    "highPriorityActions",
+    "profitTakingCandidates",
+    "dipEntryCandidates",
+    "riskFlags",
+    "macroView",
+    "disciplineChecklist",
+    "disclaimer"
+  ],
+  "properties": {
+    "generatedAt": {
+      "type": "string"
+    },
+    "highPriorityActions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["symbol", "action", "rationale", "confidence"],
+        "properties": {
+          "symbol": { "type": "string" },
+          "action": { "type": "string" },
+          "rationale": { "type": "string" },
+          "confidence": {
+            "type": "string",
+            "enum": ["low", "medium", "high"]
+          }
+        }
+      }
+    },
+    "profitTakingCandidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["symbol", "reason", "suggestedDiscipline"],
+        "properties": {
+          "symbol": { "type": "string" },
+          "reason": { "type": "string" },
+          "suggestedDiscipline": { "type": "string" }
+        }
+      }
+    },
+    "dipEntryCandidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["symbol", "reason", "invalidator"],
+        "properties": {
+          "symbol": { "type": "string" },
+          "reason": { "type": "string" },
+          "invalidator": { "type": "string" }
+        }
+      }
+    },
+    "riskFlags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["symbol", "risk", "severity"],
+        "properties": {
+          "symbol": { "type": "string" },
+          "risk": { "type": "string" },
+          "severity": {
+            "type": "string",
+            "enum": ["low", "medium", "high"]
+          }
+        }
+      }
+    },
+    "macroView": {
+      "type": "string"
+    },
+    "disciplineChecklist": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disclaimer": {
+      "type": "string"
+    }
+  }
+}

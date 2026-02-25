@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-02-25T05:27:30.275Z",
+  "symbolsTracked": 7,
+  "alertsCount": 8,
+  "topAlerts": [
+    {
+      "id": "MSFT-1M-down-critical-16.51",
+      "symbol": "MSFT",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -16.51,
+      "threshold": -12,
+      "message": "MSFT is deeply discounted versus 1M performance."
+    },
+    {
+      "id": "MSFT-1M-down-critical-16.51",
+      "symbol": "MSFT",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -16.51,
+      "threshold": -9,
+      "message": "MSFT has trended down for the month."
+    },
+    {
+      "id": "AMZN-1M-down-critical-12.79",
+      "symbol": "AMZN",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -12.79,
+      "threshold": -12,
+      "message": "AMZN is deeply discounted versus 1M performance."
+    },
+    {
+      "id": "AMZN-1M-down-critical-12.79",
+      "symbol": "AMZN",
+      "window": "1M",
+      "direction": "down",
+      "severity": "critical",
+      "value": -12.79,
+      "threshold": -9,
+      "message": "AMZN has trended down for the month."
+    },
+    {
+      "id": "AAPL-STREAK-up-info-3.00",
+      "symbol": "AAPL",
+      "window": "STREAK",
+      "direction": "up",
+      "severity": "info",
+      "value": 3,
+      "threshold": 3,
+      "message": "AAPL has 3 up days in a row."
+    },
+    {
+      "id": "NVDA-STREAK-up-info-3.00",
+      "symbol": "NVDA",
+      "window": "STREAK",
+      "direction": "up",
+      "severity": "info",
+      "value": 3,
+      "threshold": 3,
+      "message": "NVDA has 3 up days in a row."
+    }
+  ],
+  "topMovers": [
+    {
+      "symbol": "TSLA",
+      "pct1d": 2.39
+    },
+    {
+      "symbol": "AAPL",
+      "pct1d": 2.24
+    },
+    {
+      "symbol": "AMZN",
+      "pct1d": 1.6
+    },
+    {
+      "symbol": "MSFT",
+      "pct1d": 1.18
+    },
+    {
+      "symbol": "NVDA",
+      "pct1d": 0.68
+    }
+  ],
+  "portfolioSummary": {
+    "totalCostBasis": 9990,
+    "totalMarketValue": 13533.15,
+    "totalUnrealizedPnl": 3543.15,
+    "totalReturnPct": 35.47
+  }
+}

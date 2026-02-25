@@ -1,0 +1,21 @@
+{
+  "suddenDrop": {
+    "day": 4,
+    "week": 8,
+    "month": 12
+  },
+  "sustainedRise": {
+    "day": 2,
+    "week": 5,
+    "month": 10
+  },
+  "sustainedDrop": {
+    "day": 2,
+    "week": 5,
+    "month": 9
+  },
+  "streak": {
+    "upDays": 3,
+    "downDays": 3
+  }
+}

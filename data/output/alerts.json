@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MSFT-1M-down-critical-16.51",
+    "symbol": "MSFT",
+    "window": "1M",
+    "direction": "down",
+    "severity": "critical",
+    "value": -16.51,
+    "threshold": -12,
+    "message": "MSFT is deeply discounted versus 1M performance."
+  },
+  {
+    "id": "MSFT-1M-down-critical-16.51",
+    "symbol": "MSFT",
+    "window": "1M",
+    "direction": "down",
+    "severity": "critical",
+    "value": -16.51,
+    "threshold": -9,
+    "message": "MSFT has trended down for the month."
+  },
+  {
+    "id": "AMZN-1M-down-critical-12.79",
+    "symbol": "AMZN",
+    "window": "1M",
+    "direction": "down",
+    "severity": "critical",
+    "value": -12.79,
+    "threshold": -12,
+    "message": "AMZN is deeply discounted versus 1M performance."
+  },
+  {
+    "id": "AMZN-1M-down-critical-12.79",
+    "symbol": "AMZN",
+    "window": "1M",
+    "direction": "down",
+    "severity": "critical",
+    "value": -12.79,
+    "threshold": -9,
+    "message": "AMZN has trended down for the month."
+  },
+  {
+    "id": "AAPL-STREAK-up-info-3.00",
+    "symbol": "AAPL",
+    "window": "STREAK",
+    "direction": "up",
+    "severity": "info",
+    "value": 3,
+    "threshold": 3,
+    "message": "AAPL has 3 up days in a row."
+  },
+  {
+    "id": "NVDA-STREAK-up-info-3.00",
+    "symbol": "NVDA",
+    "window": "STREAK",
+    "direction": "up",
+    "severity": "info",
+    "value": 3,
+    "threshold": 3,
+    "message": "NVDA has 3 up days in a row."
+  },
+  {
+    "id": "TSLA-1D-up-info-2.39",
+    "symbol": "TSLA",
+    "window": "1D",
+    "direction": "up",
+    "severity": "info",
+    "value": 2.39,
+    "threshold": 2,
+    "message": "TSLA is extending a short-term rise."
+  },
+  {
+    "id": "AAPL-1D-up-info-2.24",
+    "symbol": "AAPL",
+    "window": "1D",
+    "direction": "up",
+    "severity": "info",
+    "value": 2.24,
+    "threshold": 2,
+    "message": "AAPL is extending a short-term rise."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "cron": "15 18 * * 1-5",
+  "timezone": "America/New_York",
+  "runCodexAfterRefresh": true,
+  "searchEnabled": true
+}

@@ -1,0 +1,5 @@
+symbol,shares,entry_price,market_price,cost_basis,market_value,unrealized_pnl,return_pct
+AAPL,20,178.5,272.14,3570,5442.8,1872.8,52.46
+MSFT,8,395,389,3160,3112,-48,-1.52
+NVDA,15,108,192.85,1620,2892.75,1272.75,78.56
+AMZN,10,164,208.56,1640,2085.6,445.6,27.17
