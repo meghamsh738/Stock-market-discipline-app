@@ -1,9 +1,0 @@
-symbol,window,direction,severity,value,threshold,message
-MSFT,1M,down,critical,-16.51,-12,MSFT is deeply discounted versus 1M performance.
-MSFT,1M,down,critical,-16.51,-9,MSFT has trended down for the month.
-AMZN,1M,down,critical,-12.79,-12,AMZN is deeply discounted versus 1M performance.
-AMZN,1M,down,critical,-12.79,-9,AMZN has trended down for the month.
-AAPL,STREAK,up,info,3,3,AAPL has 3 up days in a row.
-NVDA,STREAK,up,info,3,3,NVDA has 3 up days in a row.
-TSLA,1D,up,info,2.39,2,TSLA is extending a short-term rise.
-AAPL,1D,up,info,2.24,2,AAPL is extending a short-term rise.

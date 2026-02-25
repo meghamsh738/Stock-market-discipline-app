@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="700" viewBox="0 0 860 700">
+  <defs>
+    <style>
+      .bg { fill:#09111f; }
+      .phone { fill:#0d172b; stroke:#233457; stroke-width:1; }
+      .hdr { fill:#101c35; }
+      .line { stroke:#233457; stroke-width:1; }
+      .bubble { fill:#111c34; stroke:#233457; stroke-width:1; }
+      .btn { fill:#1e2f52; stroke:#233457; stroke-width:1; }
+      .text { fill:#e8efff; font-family:Segoe UI, Arial, sans-serif; font-size:14px; }
+      .mono { fill:#dfe8ff; font-family:Consolas, 'Courier New', monospace; font-size:13px; }
+      .muted { fill:#9aabd1; font-family:Segoe UI, Arial, sans-serif; font-size:12px; }
+      .btnText { fill:#dfe8ff; font-family:Segoe UI, Arial, sans-serif; font-size:13px; font-weight:600; }
+    </style>
+  </defs>
+  <rect class="bg" width="860" height="700"/>
+  <rect class="phone" x="50" y="24" rx="18" ry="18" width="760" height="650"/>
+  <rect class="hdr" x="50" y="24" rx="18" ry="18" width="760" height="46"/>
+  <rect class="hdr" x="50" y="52" width="760" height="18"/>
+  <line class="line" x1="50" y1="70" x2="810" y2="70"/>
+  <text class="text" x="68" y="53" style="font-weight:700">stock_discipline_helper_bot - /start (redacted example)</text>
+
+  <rect class="bubble" x="68" y="92" rx="14" ry="14" width="724" height="312"/>
+  <text class="text" x="84" y="118">Stock Discipline bot ready.</text>
+  <text class="text" x="84" y="150">WSL distro: Ubuntu</text>
+  <text class="mono" x="84" y="174">Stock app workdir: /mnt/e/coding projects/Stock-market-discipline-app</text>
+  <text class="mono" x="84" y="198">Runtime data root: /mnt/c/Users/&lt;WindowsUser&gt;/AppData/Roaming/stockmarket-discipline-app/runtime</text>
+  <text class="text" x="84" y="232">Main actions:</text>
+  <text class="text" x="104" y="256">- Run Analysis (refresh + codex)</text>
+  <text class="text" x="104" y="278">- Quick Analysis (codex only)</text>
+  <text class="text" x="104" y="300">- Refresh Data</text>
+  <text class="text" x="104" y="322">- Dashboard / Top Alerts / Top Movers / Portfolio</text>
+  <text class="text" x="84" y="356">Commands: /menu /analyze /quick /refresh /dashboard</text>
+  <text class="muted" x="84" y="384">If this runtime path is wrong, Telegram values may differ from the app UI.</text>
+
+  <rect class="btn" x="68" y="430" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="188" y="456">Run Analysis</text>
+  <rect class="btn" x="440" y="430" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="558" y="456">Quick Analysis</text>
+
+  <rect class="btn" x="68" y="482" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="195" y="508">Refresh Data</text>
+  <rect class="btn" x="440" y="482" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="575" y="508">Dashboard</text>
+
+  <rect class="btn" x="68" y="534" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="204" y="560">Top Alerts</text>
+  <rect class="btn" x="440" y="534" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="203" y="0" opacity="0">.</text>
+  <text class="btnText" x="579" y="560">Top Movers</text>
+
+  <rect class="btn" x="68" y="586" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="210" y="612">Portfolio</text>
+  <rect class="btn" x="440" y="586" rx="10" ry="10" width="352" height="42"/>
+  <text class="btnText" x="601" y="612">Menu</text>
+
+  <text class="muted" x="54" y="692">Redacted example screenshot - button labels and paths shown for setup verification.</text>
+</svg>

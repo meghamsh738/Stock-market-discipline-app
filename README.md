@@ -31,6 +31,13 @@ Local-first stock discipline tracker with:
 
 3. Runs Codex CLI for recommendations using those local files.
 
+Privacy note:
+
+- `data/output/` is intentionally ignored in Git because it can contain private portfolio snapshots,
+  generated recommendations, and market/news context from your local runs.
+- The packaged desktop app writes runtime config/data under your Windows user profile app-data folder
+  (`%APPDATA%\\stockmarket-discipline-app\\runtime`), not back into the repo.
+
 ## Requirements
 
 - Node.js 20+
@@ -116,6 +123,10 @@ Desktop auto-launch for Telegram remote (`C:\codex-telegram\bridge.py`):
 
 If bridge autostart succeeds, the desktop app sends a startup status check through
 `POST /api/telegram/status-check`.
+
+Detailed setup (bot creation + Windows env vars + bridge + screenshots):
+
+- `docs/telegram-bot-setup.md`
 
 ## App workflow
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+  <defs>
+    <style>
+      .bg { fill:#0b0f16; }
+      .frame { fill:#0e1117; stroke:#2a2f3a; stroke-width:1; }
+      .top { fill:#151a23; }
+      .line { stroke:#2a2f3a; stroke-width:1; }
+      .text { fill:#dce3f2; font-family:Consolas, 'Courier New', monospace; font-size:13px; }
+      .cmd { fill:#69d18a; font-family:Consolas, 'Courier New', monospace; font-size:13px; }
+      .hdr { fill:#e8eefb; font-family:Segoe UI, Arial, sans-serif; font-size:14px; font-weight:700; }
+      .muted { fill:#95a0b8; font-family:Segoe UI, Arial, sans-serif; font-size:12px; }
+    </style>
+  </defs>
+  <rect class="bg" width="1040" height="620"/>
+  <rect class="frame" x="28" y="24" rx="14" ry="14" width="984" height="560"/>
+  <rect class="top" x="28" y="24" rx="14" ry="14" width="984" height="44"/>
+  <rect class="top" x="28" y="52" width="984" height="16"/>
+  <line class="line" x1="28" y1="68" x2="1012" y2="68"/>
+  <text class="hdr" x="46" y="52">Windows PowerShell (redacted example)</text>
+
+  <text class="cmd" x="48" y="98">PS&gt;</text><text class="text" x="82" y="98"> [Environment]::SetEnvironmentVariable('TELEGRAM_BOT_TOKEN','&lt;REDACTED&gt;','User')</text>
+  <text class="cmd" x="48" y="122">PS&gt;</text><text class="text" x="82" y="122"> [Environment]::SetEnvironmentVariable('TELEGRAM_CHAT_ID','123456789','User')</text>
+  <text class="cmd" x="48" y="146">PS&gt;</text><text class="text" x="82" y="146"> [Environment]::SetEnvironmentVariable('TELEGRAM_ALLOWED_CHAT_ID','123456789','User')</text>
+  <text class="cmd" x="48" y="170">PS&gt;</text><text class="text" x="82" y="170"> [Environment]::SetEnvironmentVariable('STOCK_TELEGRAM_REMOTE_PYTHON','python','User')</text>
+  <text class="cmd" x="48" y="194">PS&gt;</text><text class="text" x="82" y="194"> [Environment]::SetEnvironmentVariable('STOCK_APP_WSL_CWD','/mnt/e/coding projects/Stock-market-discipline-app','User')</text>
+  <text class="cmd" x="48" y="218">PS&gt;</text><text class="text" x="82" y="218"> [Environment]::SetEnvironmentVariable('STOCK_APP_RUNTIME_WSL_ROOT','/mnt/c/Users/&lt;WindowsUser&gt;/AppData/Roaming/stockmarket-discipline-app/runtime','User')</text>
+
+  <text class="cmd" x="48" y="262">PS&gt;</text><text class="text" x="82" y="262"> [pscustomobject]@{ ... } | Format-List</text>
+  <text class="text" x="82" y="296">TELEGRAM_BOT_TOKEN_PRESENT       : True</text>
+  <text class="text" x="82" y="320">TELEGRAM_CHAT_ID_PRESENT         : True</text>
+  <text class="text" x="82" y="344">TELEGRAM_ALLOWED_CHAT_ID_PRESENT : True</text>
+  <text class="text" x="82" y="368">STOCK_TELEGRAM_REMOTE_PYTHON     : python</text>
+  <text class="text" x="82" y="392">STOCK_APP_WSL_CWD                : /mnt/e/coding projects/Stock-market-discipline-app</text>
+  <text class="text" x="82" y="416">STOCK_APP_RUNTIME_WSL_ROOT       : /mnt/c/Users/&lt;WindowsUser&gt;/AppData/Roaming/stockmarket-discipline-app/runtime</text>
+
+  <text class="muted" x="48" y="558">Redacted example screenshot. Do not paste real bot tokens into docs/screenshots.</text>
+</svg>
